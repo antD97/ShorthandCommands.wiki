@@ -12,7 +12,7 @@ Regex: `(?:^|^.*\s*)function (\S+):(\S+) \{\s*$`
 
 **This:**
 ```
-# File: data/example/functions/tick
+# File: data/example/functions/tick.mcfunction
 
 execute as @a[scores={time_alive=0}] run function example:player/on_death {
     say Oh no!
@@ -22,13 +22,13 @@ execute as @a[scores={time_alive=0}] run function example:player/on_death {
 
 **Turns into this:**
 ```
-# File: data/example/functions/tick
+# File: data/example/functions/tick.mcfunction
 
 execute as @a[scores={time_alive=0}] run function example:player/on_death
 ```
 
 ```
-# File: data/example/functions/player/on_death
+# File: data/example/functions/player/on_death.mcfunction
 
 say Oh no!
 say That hurt!
@@ -42,7 +42,7 @@ Regex: `^\s*(\S+):(\S+) \{\s*$`
 
 **This:**
 ```
-# File: data/example/functions/tick
+# File: data/example/functions/tick.mcfunction
 
 example:hostile/say_hello {
     say Hi!
@@ -55,14 +55,14 @@ execute as @e[type=skeleton] run function example:hostile/say_hello
 
 **Turns into this:**
 ```
-# File: data/example/functions/tick
+# File: data/example/functions/tick.mcfunction
 
 execute as @e[type=zombie] run function example:hostile/say_hello
 execute as @e[type=skeleton] run function example:hostile/say_hello
 ```
 
 ```
-# File: data/example/hostile/say_hello
+# File: data/example/hostile/say_hello.mcfunction
 
 say Hi!
 say I'm a hostile mob!
