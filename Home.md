@@ -29,7 +29,7 @@ function $:some/function
 scoreboard players set @a $cool 100
 ```
 
-# [Simplified Scoreboard Expressions]()
+# [Simplified Scoreboard Expressions](https://github.com/antD97/ShorthandCommands/wiki/Simplified-Scoreboard-Expressions)
 
 A shortened way of writing `scoreboard player ...` commands.
 
