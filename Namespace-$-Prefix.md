@@ -18,7 +18,7 @@ scoreboard players set @a my_example_datapack_cool 100
 
 # `$:` Prefix
 
-It's also common to use the repeat the namespace of a function. To keep function calls short and readable, all `$:` get replaced with the namespace of the function followed by an `:`.
+It's also common to repeat the namespace of a function. To keep function calls short and readable, all `$:` get replaced with the namespace of the function followed by an `:`.
 
 **This:**
 ```
