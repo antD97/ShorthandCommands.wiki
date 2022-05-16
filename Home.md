@@ -1,6 +1,6 @@
 Here you can learn about all the special syntax Shorthand Commands has to offer.
 
-# [Function Bodies](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions)
+# [Function Definitions](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions)
 
 Define multiple mcfunctions in a single `.mcfunction` file.
 
