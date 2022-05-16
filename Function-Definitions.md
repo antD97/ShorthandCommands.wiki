@@ -47,6 +47,7 @@ example:hostile/say_hello {
 
 execute as @e[type=zombie] run function example:hostile/say_hello
 execute as @e[type=skeleton] run function example:hostile/say_hello
+```
 
 ## Even works with nested scopes!
 
