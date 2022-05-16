@@ -13,7 +13,6 @@ Regex: (?:\s|^)#sb (\S+) (\S+) (=|\+=|-=) (-?\d+)(?:\s|$)
 #sb global objective_name -= 489
 ```
 
-
 **Turns into this:**
 ```
 scoreboard players set @a objective_name -77
@@ -21,7 +20,7 @@ scoreboard players add @s[type=creeper,scores={objective_name=111}] objective_na
 scoreboard players remove global objective_name 489
 ```
 
-# scoreboard players operation <targets> <targetObjective> <operation> <source> <sourceObjective>
+# `scoreboard players operation <targets> <targetObjective> <operation> <source> <sourceObjective>`
 
 To execute some operation using two player's scores, use the format: `#sb <targets> <targetObjective> <operation> <source> <sourceObjective>`
 
@@ -34,9 +33,27 @@ Regex: (?:\s|^)#sb (\S+) (\S+) (\+=|-=|\*=|\/=|%=|=|<|>|><) (\S+) (\S+)(?:\s|$)
 #sb global objective_name *= @s some_other_objective
 ```
 
-**Turns into this**
+**Turns into this:**
 ```
 scoreboard players set @a objective_name += @p some_other_objective
 scoreboard players add @s[type=creeper,scores={objective_name=111}] objective_name = global some_other_objective
 scoreboard players remove global objective_name *= @s some_other_objective
+```
+
+# `scoreboard players reset <targets> [<objective>]`
+
+To reset a player's score back to its default value, use the format: `#sb reset <targets> [<objective>]`
+
+Regex: (?:\s|^)#sb reset (\S+)( \S+)?(?:\s|$)
+
+**This:**
+```
+#sb reset @a objective_name
+#sb reset @e[type=creeper,scores={objective_name=-111}]
+```
+
+**Turns into this:**
+```
+scoreboard players reset @a objective_name
+scoreboard players reset @e[type=creeper,scores={objective_name=-111}]
 ```
