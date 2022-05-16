@@ -11,7 +11,7 @@ execute as @a[scores={time_alive=0}] run function example:player/on_death {
 }
 ```
 
-# [Line Break \\]()
+# [Line Break Backslash](https://github.com/antD97/ShorthandCommands/wiki/Line-Break-Backslash)
 
 Break up long lines into multiple lines using `\`.
 
