@@ -1,0 +1,42 @@
+The `scoreboard player ...` commands are commonly used for math, but can get long and become difficult to read. Expressions that start with `#sb` can be used for a more concise way of doing math through `scoreboard player ...` commands.
+
+# `scoreboard player <set,add,remove> <targets> <objective> <score>`
+
+To set, add, or remove a value from a player's score, use the format: `#sb <targets> <objective> <=,+=,-=> <score>`
+
+Regex: (?:\s|^)#sb (\S+) (\S+) (=|\+=|-=) (-?\d+)(?:\s|$)
+
+**This:**
+```
+#sb @a objective_name = -77
+#sb @s[type=creeper,scores={objective_name=111}] objective_name += 222
+#sb global objective_name -= 489
+```
+
+
+**Turns into this:**
+```
+scoreboard players set @a objective_name -77
+scoreboard players add @s[type=creeper,scores={objective_name=111}] objective_name 222
+scoreboard players remove global objective_name 489
+```
+
+# scoreboard players operation <targets> <targetObjective> <operation> <source> <sourceObjective>
+
+To execute some operation using two player's scores, use the format: `#sb <targets> <targetObjective> <operation> <source> <sourceObjective>`
+
+Regex: (?:\s|^)#sb (\S+) (\S+) (\+=|-=|\*=|\/=|%=|=|<|>|><) (\S+) (\S+)(?:\s|$)
+
+**This:**
+```
+#sb @a objective_name += @p some_other_objective
+#sb @s[type=creeper,scores={objective_name=111}] objective_name = global some_other_objective
+#sb global objective_name *= @s some_other_objective
+```
+
+**Turns into this**
+```
+scoreboard players set @a objective_name += @p some_other_objective
+scoreboard players add @s[type=creeper,scores={objective_name=111}] objective_name = global some_other_objective
+scoreboard players remove global objective_name *= @s some_other_objective
+```
