@@ -1,0 +1,39 @@
+Here you can learn about all the special syntax Shorthand Commands has to offer.
+
+# [Function Bodies]()
+
+Define multiple mcfunctions in a single `.mcfunction` file.
+
+```
+execute as @a[scores={time_alive=0}] run function example:player/on_death {
+    say Oh no!
+    say That hurt!
+}
+```
+
+# [Line Break \\]()
+
+Break up long lines into multiple lines using `\`.
+
+```
+tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
+               {"text":"that you can actually read.","color":"green"}]
+```
+
+# [Namespace $ Prefix]()
+
+A shortened way of writing the namespace of your function.
+
+```
+function $:some/function
+scoreboard players set @a $cool 100
+```
+
+# [Simplified Scoreboard Expressions]()
+
+A shortened way of writing `scoreboard player...` commands.
+
+```
+#sb @s[type=creeper,scores={objective=111}] $objective = 222
+#sb @s[type=creeper,scores={objective=111}] $objective %= @s[type=zombie,scores={objective=222}] $objective"
+```
