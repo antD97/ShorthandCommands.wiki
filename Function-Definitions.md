@@ -47,6 +47,69 @@ example:hostile/say_hello {
 
 execute as @e[type=zombie] run function example:hostile/say_hello
 execute as @e[type=skeleton] run function example:hostile/say_hello
+
+## Even works with nested scopes!
+
+**This:**
+```
+# File: data/example/functions/tick
+
+execute as @a[scores={time_alive=0}] run function example:player/on_death {
+
+    execute if score @s deaths matches 1 run function player/died_1 {
+        say Ouch!
+        say That's the first time I died!
+    }
+    
+    execute if score @s deaths matches 2 run function player/died_2 {
+        say Dang it!
+        say Not again!
+    }
+    
+    execute if score @s deaths matches 3.. run function player/died_3 {
+        say Gah!
+        say I really gotta stop dying...
+    }
+}
+```
+
+**Turns into this:**
+```
+# File: data/example/functions/tick
+
+execute as @a[scores={time_alive=0}] run function example:player/on_death
+```
+
+```
+# File: data/example/functions/player/on_death
+
+execute if score @s deaths matches 1 run function player/died_1
+
+execute if score @s deaths matches 2 run function player/died_2
+
+execute if score @s deaths matches 3.. run function player/died_3
+```
+
+```
+# File: data/example/functions/player/died_1
+
+say Ouch!
+say That's the first time I died!
+```
+
+```
+# File: data/example/functions/player/died_2
+
+say Dang it!
+say Not again!
+```
+
+```
+# File: data/example/functions/player/died_3
+
+say Gah!
+say I really gotta stop dying...
+```
 execute as @e[type=creeper] run function example:hostile/say_hello
 ```
 
