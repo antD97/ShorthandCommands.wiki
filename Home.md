@@ -31,7 +31,7 @@ scoreboard players set @a $cool 100
 
 # [Simplified Scoreboard Expressions]()
 
-A shortened way of writing `scoreboard player` commands.
+A shortened way of writing `scoreboard player ...` commands.
 
 ```
 #sb @s[type=creeper,scores={objective=111}] $objective = 222
