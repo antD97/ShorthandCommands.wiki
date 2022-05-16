@@ -1,4 +1,4 @@
-The `scoreboard player ...` commands are commonly used for math, but can get long and become difficult to read. Expressions that start with `#sb` can be used for a more concise way of doing math through `scoreboard player ...` commands.
+The `scoreboard player ...` commands are commonly used for math, but can become long and difficult to read. Expressions that start with `#sb` can be used for a more concise way of doing math through `scoreboard player ...` commands.
 
 # `scoreboard player <set,add,remove> <targets> <objective> <score>`
 
