@@ -1,4 +1,4 @@
-Every function you define no longer requires its own file. By creating a body for a function using `{}`, you can create multiple functions inside a single `.mcfunction` file.
+Every function definition no longer requires its own file. By creating a body for a function using `{}`, multiple functions can be created inside a single `.mcfunction` file.
 
 Some technical details:
 - When a `.mcfunction` file is created, it checks the namespace and function path used in the definition to decide where to create the file. For example, this definition: `example:hostile/say_hello {...}` will create a `say_hello.mcfunction` file in a directory named `hostile` in the namespace `example` of your datapack. You can create additional namespaces and directories this way.
@@ -6,7 +6,7 @@ Some technical details:
 
 # Define and Execute Functions
 
-You can define a function right when you are first using it. If you follow your `function` command with a `{`, the lines that follow until the closing `}` will be used to create a new function file for you.
+Functions can be defined when they are first being executed. By following a `function` command with a `{`, the lines that follow it until the closing `}` will be used to create a new function file.
 
 Regex: `(?:^|^.*\s*)function (\S+):(\S+) \{\s*$`
 
@@ -36,7 +36,7 @@ say That hurt!
 
 # Define a Function Without Running It
 
-If you want to define a function without running it, drop the preceding `function` keyword. The `.mcfunction` file for the function will be created, and your function definition will be removed from the file you wrote it in.
+To define a function without executing it, drop the preceding `function` keyword. The `.mcfunction` file for the function will be created, and the function definition will be removed from the file it was written in.
 
 Regex: `^\s*(\S+):(\S+) \{\s*$`
 
