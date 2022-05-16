@@ -34,6 +34,6 @@ scoreboard players set @a $cool 100
 A shortened way of writing `scoreboard player ...` commands.
 
 ```
-#sb @s[type=creeper,scores={objective=111}] $objective = 222
-#sb @s[type=creeper,scores={objective=111}] $objective %= @s[type=zombie,scores={objective=222}] $objective"
+#sb @s[type=creeper,scores={objective=111}] objective = 222
+#sb @s[type=creeper,scores={objective=111}] objective %= @s[type=zombie,scores={objective=222}] objective"
 ```
