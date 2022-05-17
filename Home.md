@@ -20,7 +20,7 @@ tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
                {"text":"that you can actually read.","color":"green"}]
 ```
 
-# [`$` Namespace Prefix](https://github.com/antD97/ShorthandCommands/wiki/Namespace-$-Prefix)
+# [`$` Namespace Prefix](https://github.com/antD97/ShorthandCommands/wiki/$-Namespace-Prefix)
 
 A shortened way of writing the namespace of your function.
 
