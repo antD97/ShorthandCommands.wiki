@@ -4,7 +4,7 @@ The `scoreboard player ...` commands are commonly used for math, but can become 
 
 To set, add, or remove a value from a player's score, use the format: `#sb <targets> <objective> <=,+=,-=> <score>`
 
-Regex: (?:\s|^)#sb (\S+) (\S+) (=|\+=|-=) (-?\d+)(?:\s|$)
+Regex: `(?:\s|^)#sb (\S+) (\S+) (=|\+=|-=) (-?\d+)(?:\s|$)`
 
 **This:**
 ```
@@ -24,7 +24,7 @@ scoreboard players remove global objective_name 489
 
 To execute some operation using two player's scores, use the format: `#sb <targets> <targetObjective> <operation> <source> <sourceObjective>`
 
-Regex: (?:\s|^)#sb (\S+) (\S+) (\+=|-=|\*=|\/=|%=|=|<|>|><) (\S+) (\S+)(?:\s|$)
+Regex: `(?:\s|^)#sb (\S+) (\S+) (\+=|-=|\*=|\/=|%=|=|<|>|><) (\S+) (\S+)(?:\s|$)`
 
 **This:**
 ```
@@ -44,7 +44,7 @@ scoreboard players remove global objective_name *= @s some_other_objective
 
 To reset a player's score back to its default value, use the format: `#sb reset <targets> [<objective>]`
 
-Regex: (?:\s|^)#sb reset (\S+)( \S+)?(?:\s|$)
+Regex: `(?:\s|^)#sb reset (\S+)( \S+)?(?:\s|$)`
 
 **This:**
 ```
