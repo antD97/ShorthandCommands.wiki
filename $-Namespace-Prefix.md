@@ -1,6 +1,6 @@
 # `$` Prefix
 
-It's common to use the namespace as a prefix to scoreboard objective names. To keep objective names short, all `$` get replaced with the namespace of the current function followed by an `_`. This can help to keep scoreboard objective names shorter and more readable.
+It is common to use a namespace as a prefix to scoreboard objective names. To keep objective names short, all `$` get replaced with the namespace of the current function followed by an `_`.
 
 **This:**
 ```
