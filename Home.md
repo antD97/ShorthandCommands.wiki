@@ -1,4 +1,4 @@
-Shorthand Commands is a tool that enables [Minecraft](https://minceraft.net/)[datapack](https://minecraft.fandom.com/wiki/Data_pack) developers to use some additional convenient syntax that makes `mcfunction` files more readable and organized. After 
+Shorthand Commands is a tool that enables [Minecraft](https://minceraft.net/) [datapack](https://minecraft.fandom.com/wiki/Data_pack) developers to use additional convenient syntax that makes `mcfunction` files more readable and organized. Minecraft won't recognize the additional syntax on its own, so, after creating a Shorthand Commands datapack project, the converter tool can be used to translate the special syntax into a regular datapack that Minecraft can understand.
 
 Here you can learn about all the special syntax Shorthand Commands has to offer.
 
