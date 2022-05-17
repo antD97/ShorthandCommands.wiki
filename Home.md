@@ -1,3 +1,5 @@
+Shorthand Commands is a tool that enables [Minecraft](https://minceraft.net/)[datapack](https://minecraft.fandom.com/wiki/Data_pack) developers to use some additional convenient syntax that makes `mcfunction` files more readable and organized. After 
+
 Here you can learn about all the special syntax Shorthand Commands has to offer.
 
 # [Function Definitions](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions)
