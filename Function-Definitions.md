@@ -66,6 +66,6 @@ say I'm a hostile mob!
 
 # Technical Details
 
-When a `.mcfunction` file is created, it checks the namespace and function path used in the definition to decide where to create the file. For example, this definition: `example:hostile/say_hello {...}` will create a `say_hello.mcfunction` file in a directory named `hostile` in the namespace `example` of the converted datapack. Additional namespaces and directories can be created this way.
+- When a `.mcfunction` file is created, it checks the namespace and function path used in the definition to decide where to create the file. For example, this definition: `example:hostile/say_hello {...}` will create a `say_hello.mcfunction` file in a directory named `hostile` in the namespace `example` of the converted datapack. Additional namespaces and directories can be created this way.
 
-While it does not affect how functions are created at all, function definitions can be nested inside of other function definitions.
+- While it does not affect how functions are created at all, function definitions can be nested inside of other function definitions.
