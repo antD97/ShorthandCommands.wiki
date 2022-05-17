@@ -36,7 +36,7 @@ function my_example_datapack:some/function
 
 # Technical details:
 
-- The namespace that will replace the `$` or `$:`, is determined by the function it is used inside of. This means that, for function definitions that use a different namespace than the file it resides in, the namespace will be different the file. See [this page](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions) for more information on function definitions.
+The namespace that will replace the `$` or `$:`, is determined by the function it is used inside of. This means that, for function definitions that use a different namespace than the file it resides in, the namespace will be different the file. See [this page](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions) for more information on function definitions.
 
 **This:**
 ```
