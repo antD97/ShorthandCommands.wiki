@@ -1,4 +1,4 @@
-Shorthand Commands is a tool that enables [Minecraft](https://minceraft.net/)
+Shorthand Commands is a simple transpiler tool that enables [Minecraft](https://minceraft.net/)
 [datapack](https://minecraft.fandom.com/wiki/Data_pack) developers to use additional convenient
 syntax that makes `mcfunction` files more readable and organized. Checkout the
 [project page](https://github.com/antD97/ShorthandCommands) for a detailed readme.
