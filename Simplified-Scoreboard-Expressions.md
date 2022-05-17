@@ -1,8 +1,11 @@
-The `scoreboard player ...` commands are commonly used for math, but can become long and difficult to read. Expressions that start with `#sb` can be used for a more concise way of doing math through `scoreboard player ...` commands.
+`scoreboard player ...` commands are commonly used for math, but can become long and difficult to
+read. Expressions that start with `#sb` can be used for a more concise way of doing math through
+`scoreboard player ...` commands.
 
 # `scoreboard player <set,add,remove> <targets> <objective> <score>`
 
-To set, add, or remove a value from a player's score, use the format: `#sb <targets> <objective> <=,+=,-=> <score>`
+To set, add, or remove a value from a player's score, use the format:
+`#sb <targets> <objective> <=,+=,-=> <score>`
 
 Regex: `(?:\s|^)#sb (\S+) (\S+) (=|\+=|-=) (-?\d+)(?:\s|$)`
 
@@ -22,7 +25,8 @@ scoreboard players remove global objective_name 489
 
 # `scoreboard players operation <targets> <targetObjective> <operation> <source> <sourceObjective>`
 
-To execute some operation using two player's scores, use the format: `#sb <targets> <targetObjective> <operation> <source> <sourceObjective>`
+To execute an operation using two player's scores, use the format:
+`#sb <targets> <targetObjective> <operation> <source> <sourceObjective>`
 
 Regex: `(?:\s|^)#sb (\S+) (\S+) (\+=|-=|\*=|\/=|%=|=|<|>|><) (\S+) (\S+)(?:\s|$)`
 

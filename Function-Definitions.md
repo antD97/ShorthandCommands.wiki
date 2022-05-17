@@ -1,8 +1,10 @@
-Every function definition no longer requires its own file. By creating a body for a function using `{}`, multiple functions can be created inside a single `.mcfunction` file.
+Every function definition no longer requires its own file. By creating a body for a function using
+`{}`, multiple functions can be created inside a single `.mcfunction` file.
 
 # Define and Execute Functions
 
-Functions can be defined when they are first being executed. By following a `function` command with a `{`, the lines that follow it until the closing `}` will be used to create a new function file.
+Functions can be defined when they are first being executed. By following a `function` command with
+a `{`, the lines that follow it until the closing `}` will be used to create a new function file.
 
 Regex: `(?:^|^.*\s*)function (\S+):(\S+) \{\s*$`
 
@@ -32,7 +34,9 @@ say That hurt!
 
 # Define a Function Without Running It
 
-To define a function without executing it, drop the preceding `function` keyword. The `.mcfunction` file for the function will be created, and the function definition will be removed from the file it was written in.
+To define a function without executing it, drop the preceding `function` keyword. The `.mcfunction`
+file for the function will be created, and the function definition will be removed from the file it
+was written in.
 
 Regex: `^\s*(\S+):(\S+) \{\s*$`
 
@@ -66,6 +70,11 @@ say I'm a hostile mob!
 
 # Technical Details
 
-- When a `.mcfunction` file is created, it checks the namespace and function path used in the definition to decide where to create the file. For example, this definition: `example:hostile/say_hello {...}` will create a `say_hello.mcfunction` file in a directory named `hostile` in the namespace `example` of the converted datapack. Additional namespaces and directories can be created this way.
+- When a `.mcfunction` file is created, it checks the namespace and function path used in the
+  definition to decide where to create the file. For example, this definition:
+  `example:hostile/say_hello {...}` will create a `say_hello.mcfunction` file in a directory named
+  `hostile` in the namespace `example` of the converted datapack. Namespaces and directories will
+  be created automatically for the new file.
 
-- While it does not affect how functions are created at all, function definitions can be nested inside of other function definitions.
+- While it does not affect how the function files are generated, function definitions can be nested
+  inside of other function definitions.

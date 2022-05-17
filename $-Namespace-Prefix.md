@@ -1,6 +1,7 @@
 # `$` Prefix
 
-It is common to use a namespace as a prefix to scoreboard objective names. To keep objective names short, all `$` get replaced with the namespace of the current function followed by an `_`.
+It is common to use a namespace as a prefix to scoreboard objective names. To keep objective names
+short, all `$` get replaced with the namespace of the current function followed by an `_`.
 
 **This:**
 ```
@@ -18,7 +19,8 @@ scoreboard players set @a my_example_datapack_cool 100
 
 # `$:` Prefix
 
-It's also common to repeat the namespace of a function. To keep function calls short and readable, all `$:` get replaced with the namespace of the current function followed by an `:`.
+It's also common to repeat the namespace of a function. To keep function calls short and readable,
+all `$:` get replaced with the namespace of the current function followed by an `:`.
 
 **This:**
 ```
@@ -36,7 +38,11 @@ function my_example_datapack:some/function
 
 # Technical Details
 
-- The namespace that will replace the `$` or `$:`, is determined by the function it is used inside of. This means that, for function definitions that use a different namespace than the file it resides in, the namespace will be different the file. See [this page](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions) for more information on function definitions.
+- The namespace that will replace the `$` or `$:`, is determined by the function definition it is
+  used within. This means that, for function definitions that use a different namespace than the
+  file it resides in, the namespace will be different from the file. See
+  [this page](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions) for more
+  information on function definitions.
 
 **This:**
 ```
