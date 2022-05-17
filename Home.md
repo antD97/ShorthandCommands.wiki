@@ -1,6 +1,6 @@
 Shorthand Commands is a simple transpiler tool that enables [Minecraft](https://minceraft.net/)
 [datapack](https://minecraft.fandom.com/wiki/Data_pack) developers to use additional convenient
-syntax that makes `mcfunction` files more readable and organized. Checkout the
+syntax that makes `.mcfunction` files more readable and organized. Checkout the
 [project page](https://github.com/antD97/ShorthandCommands) for a detailed readme.
 
 Here you can learn about all the special syntax Shorthand Commands has to offer.
