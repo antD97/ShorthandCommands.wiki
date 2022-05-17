@@ -5,7 +5,7 @@ syntax that makes `mcfunction` files more readable and organized. Checkout the
 
 Here you can learn about all the special syntax Shorthand Commands has to offer.
 
-# [Function Definitions](https://github.com/antD97/ShorthandCommands/wiki/Function-Definitions)
+# [Function Definitions](Function-Definitions)
 
 Define multiple mcfunctions in a single `.mcfunction` file.
 
@@ -16,7 +16,7 @@ execute as @a[scores={time_alive=0}] run function example:player/on_death {
 }
 ```
 
-# [Line Break Backslash](https://github.com/antD97/ShorthandCommands/wiki/Line-Break-Backslash)
+# [Line Break Backslash](Line-Break-Backslash)
 
 Break up long lines into multiple lines using `\`.
 
@@ -25,7 +25,7 @@ tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
                {"text":"that you can actually read.","color":"green"}]
 ```
 
-# [`$` Namespace Prefix](https://github.com/antD97/ShorthandCommands/wiki/$-Namespace-Prefix)
+# [`$` Namespace Prefix]($-Namespace-Prefix)
 
 A shortened way of writing the namespace of your function.
 
@@ -34,7 +34,7 @@ function $:some/function
 scoreboard players set @a $cool 100
 ```
 
-# [Simplified Scoreboard Expressions](https://github.com/antD97/ShorthandCommands/wiki/Simplified-Scoreboard-Expressions)
+# [Simplified Scoreboard Expressions](Simplified-Scoreboard-Expressions)
 
 A shortened way of writing `scoreboard player ...` commands.
 
