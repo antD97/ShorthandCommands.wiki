@@ -45,7 +45,8 @@ scoreboard players remove global objective_name *= @s some_other_objective
 
 # `scoreboard players reset <targets> [<objective>]`
 
-To reset a player's score back to its default value, use the format: `#!sb reset <targets> [<objective>]`
+To reset a player's score back to its default value, use the format:
+`#!sb reset <targets> [<objective>]`
 
 Regex: `(?:\s|^)#!sb reset (\S+)( \S+)?(?:\s|$)`
 
@@ -59,4 +60,20 @@ Regex: `(?:\s|^)#!sb reset (\S+)( \S+)?(?:\s|$)`
 ```
 scoreboard players reset @a objective_name
 scoreboard players reset @e[type=creeper,scores={objective_name=-111}]
+```
+
+# `scoreboard players enable <targets> <objective>`
+
+To enable a player's trigger score, use the format: `#!sb enable <targets> <objective>`
+
+Regex: `(?:\s|^)#!sb enable (\S+) (\S+)(?:\s|$)`
+
+**This:**
+```
+#!sb enable @a objective_name
+```
+
+**Turns into this:**
+```
+scoreboard players enable @a objective_name
 ```
