@@ -10,37 +10,11 @@ Here you can learn about all the special syntax Shorthand Commands has to offer.
 Define multiple mcfunctions in a single `.mcfunction` file.
 
 ```
-execute as @a[scores={time_alive=0}] run function example:player/on_death {
+execute as @a[scores={time_alive=0}] run function example:player/on_death
+{
     say Oh no!
     say That hurt!
 }
-```
-
-# [Line Break Backslash](Line-Break-Backslash)
-
-Break up long lines into multiple lines using `\`.
-
-```
-tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
-               {"text":"that you can actually read.","color":"green"}]
-```
-
-# [`$` Namespace Prefix]($-Namespace-Prefix)
-
-A shortened way of writing the namespace of your function.
-
-```
-function $:some/function
-scoreboard players set @a $cool 100
-```
-
-# [Simplified Scoreboard Expressions](Simplified-Scoreboard-Expressions)
-
-A concise way of writing `scoreboard player ...` commands.
-
-```
-#!sb @s[type=creeper,scores={objective=111}] objective = 222
-#!sb @s[type=creeper,scores={objective=111}] objective %= @s[type=zombie,scores={objective=222}] objective"
 ```
 
 # [Repeat Lines](Repeat-Lines)
@@ -48,15 +22,45 @@ A concise way of writing `scoreboard player ...` commands.
 Repeat a line `n` times.
 
 ```
-#!10x particle minecraft:ambient_entity_effect ~ ~ ~ 170 0 0 255 0
+#!10x
+particle minecraft:ambient_entity_effect ~ ~ ~ 170 0 0 255 0
 ```
 
-# [Multi-type Entity Selectors](Multi-type-Entity-Selectors)
+# [Find & Multi-replace](Find-&-Multi-replace)
 
-Select multiple entity types in a single entity selector.
+Repeat a line while replacing part of it with values from a list.
 
 ```
-execute as @e[type={zombie,creeper,skeleton}] run say I'm a hostile mob!
+#!find=creeper
+#!replace=creeper|skeleton|zombie
+execute as @e[type=creeper] run say I'm a creeper!
+```
+
+# [Simplified Scoreboard Expressions](Simplified-Scoreboard-Expressions)
+
+A shortened way of writing `scoreboard player ...` commands.
+
+```
+#!sb @s[type=creeper,scores={objective=111}] objective = 222
+#!sb @s[type=creeper,scores={objective=111}] objective %= @s[type=zombie,scores={objective=222}] objective"
+```
+
+# [`__` Namespace Prefix](__-Namespace-Prefix)
+
+A shortened way of writing the namespace of your function.
+
+```
+function __:some/function
+scoreboard players set @a __cool 100
+```
+
+# [Line Break Backslash](Line-Break-Backslash)
+
+Break up long lines into multiple lines using ``\``.
+
+```
+tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
+               {"text":"that you can actually read.","color":"green"}]
 ```
 
 # [Lint Hiding](Lint-Hiding)
@@ -64,5 +68,12 @@ execute as @e[type={zombie,creeper,skeleton}] run say I'm a hostile mob!
 A makeshift way of hiding text editor error indicators.
 
 ```
-#! execute as @s[scores={$deaths=1}] run function $:my_function
+function my_namespace:introduce
+#! {
+    say Hello!
+    say I am @s!
+#! }
+
+#! tellraw @a ["",{"text":"A long tellraw command\n","color":"aqua"},\
+               #! {"text":"that you can actually read.","color":"green"}]
 ```
