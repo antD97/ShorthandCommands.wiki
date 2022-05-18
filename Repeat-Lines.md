@@ -1,8 +1,8 @@
-Adding `#<n>x` to the end of a line will repeat that line `<n>` times.
+Adding `#!<n>x` to the beginning of a line will repeat that line `<n>` times.
 
 **This:**
 ```
-particle minecraft:ambient_entity_effect ~ ~ ~ 170 0 0 255 0 #10x
+#!10x particle minecraft:ambient_entity_effect ~ ~ ~ 170 0 0 255 0
 ```
 
 **Turns into this:**
