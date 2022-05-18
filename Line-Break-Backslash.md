@@ -11,9 +11,9 @@ tellraw @a [{"text":"A long tellraw command\n","color":"aqua"},\
 tellraw @a [{"text":"A long tellraw command\n","color":"aqua"},{"text":"that you can actually read.","color":"green"}]
 ```
 
-# Technical Details
+# Additional Details
 
 - When lines are concatenated by the tool, only the `\` is removed from the first line and all
   leading whitespace is removed from the following line. To ensure there is a space between the two
-  lines after they are joined, put a space before the `\`. To ensure there is no space, don't put a
+  lines after they are joined, leave a space before the `\`. To ensure there is no space, have no
   space before the `\`.

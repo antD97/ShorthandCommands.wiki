@@ -36,7 +36,7 @@ function $:some/function
 function my_example_datapack:some/function
 ```
 
-# Technical Details
+# Additional Details
 
 - The namespace that will replace the `$` is determined by the function definition it is used
   within. This means that, for function definitions that use a different namespace than the file it

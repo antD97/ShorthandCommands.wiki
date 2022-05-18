@@ -68,7 +68,7 @@ say Hi!
 say I'm a hostile mob!
 ```
 
-# Technical Details
+# Additional Details
 
 - When a `.mcfunction` file is created, it checks the namespace and function path used in the
   definition to decide where to create the file. For example, this definition:
@@ -78,3 +78,7 @@ say I'm a hostile mob!
 
 - While it does not affect how the function files are generated, function definitions can be nested
   inside of other function definitions.
+
+- `.mcfunction` files that end up with no executable commands after being converted will not be
+  saved to the final converted datapack. This means that a `.mcfunction` files can be used solely
+  for defining functions and will not needlessly become an empty function.

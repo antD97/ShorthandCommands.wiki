@@ -36,9 +36,33 @@ scoreboard players set @a $cool 100
 
 # [Simplified Scoreboard Expressions](Simplified-Scoreboard-Expressions)
 
-A shortened way of writing `scoreboard player ...` commands.
+A concise way of writing `scoreboard player ...` commands.
 
 ```
 #sb @s[type=creeper,scores={objective=111}] objective = 222
 #sb @s[type=creeper,scores={objective=111}] objective %= @s[type=zombie,scores={objective=222}] objective"
+```
+
+# [Repeat Lines](Repeat-Lines)
+
+Repeat a line `n` times.
+
+```
+particle minecraft:ambient_entity_effect ~ ~ ~ 170 0 0 255 0 #10x
+```
+
+# [Multi-type Entity Selectors](Multi-type-Entity-Selectors)
+
+Select multiple entity types in a single entity selector.
+
+```
+execute as @e[type={zombie,creeper,skeleton}] run say I'm a hostile mob!
+```
+
+# [Lint Hiding](Lint-Hiding)
+
+A makeshift way of hiding text editor error indicators.
+
+```
+#! execute as @s[scores={$deaths=1}] run function $:my_function
 ```
